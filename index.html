@@ -126,6 +126,7 @@
               <div class="project-title-row"><h3>Student Project Allocation System</h3><span class="project-category">DBMS</span></div>
               <p>A database project focused on allocating projects to students, developed as part of the DBMS subject using SQL.</p>
               <div class="project-tags"><span>SQL</span><span>DBMS</span></div>
+              <button class="project-details-button" type="button" data-project="Student Project Allocation System">View Details <span>↗</span></button>
             </div>
           </article>
           <article class="project-card">
@@ -134,6 +135,7 @@
               <div class="project-title-row"><h3>Sports Arena Website</h3><span class="project-category">C++</span></div>
               <p>A sports arena website created using C++, HTML, CSS, and JavaScript.</p>
               <div class="project-tags"><span>C++</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+              <button class="project-details-button" type="button" data-project="Sports Arena Website">View Details <span>↗</span></button>
             </div>
           </article>
           <article class="project-card">
@@ -142,6 +144,7 @@
               <div class="project-title-row"><h3>Human Detection App</h3><span class="project-category">ICT</span></div>
               <p>A camera-based human detection application tested using the laptop's built-in camera. Visual Studio Code was used as the development environment.</p>
               <div class="project-tags"><span>Visual Studio Code</span><span>Laptop Camera</span></div>
+              <button class="project-details-button" type="button" data-project="Human Detection App">View Details <span>↗</span></button>
             </div>
           </article>
           <article class="project-card project-wide">
@@ -152,6 +155,7 @@
               <div class="project-title-row"><h3>Automata Vending Machine</h3><span class="project-category">DLD Lab</span></div>
               <p>A vending machine control unit designed using a finite state machine (FSM) and simulated in Multisim. The circuit includes money input, balance display, product selection, and dispense indicators.</p>
               <div class="project-tags"><span>Multisim</span><span>FSM</span><span>DLD</span></div>
+              <button class="project-details-button" type="button" data-project="Automata Vending Machine">View Details <span>↗</span></button>
             </div>
           </article>
           <article class="project-card project-wide">
@@ -160,12 +164,28 @@
               <div class="project-title-row"><h3>Library Management System</h3><span class="project-category">Software Engineering</span></div>
               <p>A library management system developed using SQL as part of the Software Engineering subject.</p>
               <div class="project-tags"><span>SQL</span><span>Database Design</span></div>
+              <button class="project-details-button" type="button" data-project="Library Management System">View Details <span>↗</span></button>
             </div>
           </article>
         </div>
         <p class="project-reminder">Academic projects completed as part of my Computer Science studies. The illustrated previews are visual representations; the vending machine card includes my actual Multisim project screenshot.</p>
       </div>
     </section>
+
+
+    <dialog class="project-modal" id="projectModal" aria-labelledby="modalTitle">
+      <div class="project-modal-content">
+        <button class="modal-close" id="modalClose" type="button" aria-label="Close project details">&times;</button>
+        <p class="modal-eyebrow">PROJECT DETAILS</p>
+        <h2 id="modalTitle">Project title</h2>
+        <p id="modalDescription"></p>
+        <div class="modal-tech-wrap">
+          <h3>Technologies / Tools</h3>
+          <div class="project-tags" id="modalTechnologies"></div>
+        </div>
+        <a class="project-details-button modal-repository-link" id="modalRepositoryLink" href="#" target="_blank" rel="noopener noreferrer" hidden>View GitHub Repository <span>↗</span></a>
+      </div>
+    </dialog>
 
     <section class="contact-section" id="contact">
       <div class="container contact-inner">

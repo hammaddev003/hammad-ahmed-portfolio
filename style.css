@@ -46,3 +46,26 @@
 .project-reminder{color:#8f9db8;text-align:center;margin-top:24px;font-size:10px}
 @media(max-width:900px){.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.project-card,.project-card:nth-child(4),.project-card:nth-child(5){grid-column:auto}.project-image,.project-image-link{height:185px}}
 @media(max-width:600px){.projects-section{padding:70px 0}.projects-subtitle{font-size:12px;max-width:320px;margin:8px auto 0}.project-grid{grid-template-columns:1fr;gap:15px}.project-image,.project-image-link{height:190px}.project-info{min-height:0}.project-info p{min-height:0}}
+
+
+/* Clickable project details and accessible popup */
+.project-details-button{display:inline-flex;align-items:center;gap:10px;margin-top:15px;padding:9px 13px;border:1px solid #5e72c8;border-radius:7px;background:linear-gradient(100deg,#283c68,#3b2b67);color:#fff;font:700 11px 'DM Sans',sans-serif;cursor:pointer;transition:transform .2s,background .2s,border-color .2s}
+.project-details-button:hover{transform:translateY(-2px);background:linear-gradient(100deg,#36558e,#563c89);border-color:#a18aff}
+.project-details-button span{color:#ffad7b;font-size:14px}
+.project-modal{width:min(540px,calc(100% - 32px));max-width:540px;padding:0;border:1px solid #52648b;border-radius:16px;background:#121e34;color:#f7f9ff;box-shadow:0 25px 90px #0009}
+.project-modal::backdrop{background:rgba(4,9,19,.78);backdrop-filter:blur(5px)}
+.project-modal-content{position:relative;padding:34px}
+.modal-close{position:absolute;top:14px;right:16px;width:34px;height:34px;border:1px solid #465675;border-radius:50%;background:#202e49;color:#fff;font-size:23px;line-height:1;cursor:pointer}
+.modal-close:hover{background:#3a4d70}
+.modal-eyebrow{margin:0 0 10px;color:#ffad7b;font-size:10px;font-weight:700;letter-spacing:2px}
+.project-modal h2{max-width:420px;margin:0 35px 15px 0;color:#fff;font:700 26px/1.2 'Space Grotesk',sans-serif}
+.project-modal-content>p:not(.modal-eyebrow){margin:0;color:#bdc9df;font-size:13px;line-height:1.85}
+.modal-tech-wrap{margin-top:25px;padding-top:18px;border-top:1px solid #354663}
+.modal-tech-wrap h3{margin:0 0 10px;color:#eaf0ff;font:600 13px 'Space Grotesk',sans-serif}
+.modal-tech-wrap .project-tags{margin-top:0}
+@media(max-width:600px){.project-modal-content{padding:28px 22px}.project-modal h2{font-size:22px}}
+
+
+/* GitHub repository link inside project details */
+.modal-repository-link { display: inline-flex; margin-top: 1.25rem; text-decoration: none; cursor: pointer; }
+.modal-repository-link[hidden] { display: none; }
