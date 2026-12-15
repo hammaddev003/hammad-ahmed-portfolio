@@ -69,3 +69,12 @@
 /* GitHub repository link inside project details */
 .modal-repository-link { display: inline-flex; margin-top: 1.25rem; text-decoration: none; cursor: pointer; }
 .modal-repository-link[hidden] { display: none; }
+
+/* Consistent dark background for portfolio sections */
+.about-section,
+.education-section,
+.skills-section {
+    background: #111d31 !important;
+    color: #f7f9ff;
+}
+
