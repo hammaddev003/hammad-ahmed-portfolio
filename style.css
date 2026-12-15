@@ -86,3 +86,46 @@ html body section.section.skills-section {
     background: #111d31 !important;
     color: #f7f9ff !important;
 }
+
+/* Final readable dark section styling */
+.about-section .about-copy,
+.about-section .about-copy p,
+.about-section .about-copy strong {
+    color: #f7f9ff !important;
+}
+
+.about-section .about-copy p {
+    color: #b8c4d6 !important;
+}
+
+.education-section .education-card {
+    background: #1b2940 !important;
+    border-color: #34445f !important;
+    color: #f7f9ff !important;
+}
+
+.education-section .education-card h3,
+.education-section .education-card strong {
+    color: #f7f9ff !important;
+}
+
+.education-section .education-card p,
+.education-section .education-card span {
+    color: #b8c4d6 !important;
+}
+
+.skills-section .skill-card {
+    background: #17243a !important;
+    border-color: #52627c !important;
+    color: #f7f9ff !important;
+}
+
+.skills-section .skill-card h3 {
+    color: #f7f9ff !important;
+}
+
+.skills-section .skill-card p,
+.skills-section .skill-card .project-info {
+    color: #b8c4d6 !important;
+}
+
