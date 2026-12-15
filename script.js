@@ -78,3 +78,32 @@ modalClose?.addEventListener("click", () => projectModal.close());
 projectModal?.addEventListener("click", (event) => {
   if (event.target === projectModal) projectModal.close();
 });
+
+// Dark / Light Theme Toggle
+const themeToggle = document.getElementById("themeToggle");
+const themeIcon = document.getElementById("themeIcon");
+const savedTheme = localStorage.getItem("portfolio-theme") || "dark";
+
+function applyTheme(theme) {
+    document.documentElement.setAttribute("data-theme", theme);
+
+    if (themeIcon) {
+        themeIcon.textContent = theme === "light" ? "☾" : "☀";
+    }
+
+    if (themeToggle) {
+        themeToggle.setAttribute(
+            "aria-label",
+            theme === "light" ? "Switch to dark mode" : "Switch to light mode"
+        );
+    }
+
+    localStorage.setItem("portfolio-theme", theme);
+}
+
+applyTheme(savedTheme);
+
+themeToggle?.addEventListener("click", () => {
+    const currentTheme = document.documentElement.getAttribute("data-theme");
+    applyTheme(currentTheme === "dark" ? "light" : "dark");
+});
